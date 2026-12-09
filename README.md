@@ -1,25 +1,15 @@
-# Practical 01 – Photoshop Basic Tools
+# Adobe-Photoshop-Practicals (UAC012P)
 
 ## Student Details
 - Name: Akshit Kasana
 - Roll Number: 253026028
 - Course: BCA
+- Subject: Desktop Publishing (UAC012P)
 
-## Objective
-To understand the Photoshop interface and practice basic Photoshop tools.
-
-## Tools Used
-- Move Tool
-- Marquee Tool
-- Lasso Tool
-- Brush Tool
-- Eraser Tool
-- Shape Tool
-- Text Tool
-
-## Output
-The final output was created using Adobe Photoshop (1200 x 800 px) and exported as JPG.
-
-## Files
-- PSD: Practical_01_Akshit_Kasana_253026028.psd
-- Output: Practical_01_Akshit_Kasana_253026028.jpg
+## Practicals Included
+- Practical-01: Photoshop Interface and Basic Tools
+- Practical-02: Photo Editing and Basic Retouching
+- Practical-03: Layers, Masks and Creative Composition
+- Practical-04: Advanced Selection, Color Correction and Adjustment Layers
+- Practical-05: Filters, Effects, Custom Brushes and Blending Modes
+- Practical-06: Complete Photoshop Project – Promotional Poster
